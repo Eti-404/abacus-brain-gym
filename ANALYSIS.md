@@ -1,35 +1,16 @@
-# Comprehensive Site Analysis — Abacus Brain Gym
+# Site Analysis - Abacus Brain Gym
 
-**Target:** https://abacusbraingymbd.com  
-**Analyzed:** 2026-12-13
+Checked `https://abacusbraingymbd.com` on Dec 13, 2026.
 
-## 1. Architecture Overview
-Abacus Brain Gym runs on WordPress `7.2` (PHP `8.3.37`) hosted on Hostinger with LiteSpeed Cache. The frontend is built using **Phlox Pro `5.17.7`** (`auxin-*` companion suite) and **Elementor `4.4.3`**, supplemented by **Depicter** sliders, **Fluent Forms** (`6` active forms for enrollment, appointments, events, contact, and subscriptions), **Chaty** WhatsApp/floating contact, and **GTranslate**.
+## Setup
 
-All theme-level CSS customizations reside in WordPress Customizer Additional CSS (`post_type=custom_css`, ID `78`, ~152 KB), exported in `assets/css/phlox-pro-custom.css`. There is no custom WordPress plugin or child theme.
+WordPress 7.2 on PHP 8.3.37 (Hostinger + LiteSpeed Cache). Frontend is built with Phlox Pro 5.17.7, Elementor 4.4.3, and Depicter sliders. Lead capture and enrollment run through 6 Fluent Forms (contact, subscription, event registration, appointments, and program enrollment).
 
-## 2. Live Frontend Structure (`/` Homepage)
-- **Title:** `Homepage - Abacus Brain Gym`
-- **H1:** `Unlock Your Child's Genius with Abacus Training`
-- **Key Sections (H2s):**
-  - `Empower Your Child Today`
-  - `ABG Little Champ (Junior)` & `ABG Genius (Senior)`
-  - `Why Abacus Math is the Secret to Mental Mastery`
-  - `What sets Abacus Brain Gym apart from other learning programs`
-  - `20+ Years` / `Global Network` / `Collaborations & Partnerships`
-  - `Our Success Stories` (Testimonials)
-  - `Start Your Child's Journey With Abacus`
-  - `Frequently Asked Questions (FAQ)` & `Contact Us`
-- **Media:** Gallery (`/gallery/`) embeds 6 hosted MP4 videos (`ABG-V01.mp4`, `ABG-V02.mp4`, `ABG-V03*.mp4`).
+There is no custom plugin or child theme; theme styling is stored in Customizer Additional CSS (`assets/css/phlox-pro-custom.css`).
 
-## 3. Gaps & Technical Debt
-- **Demo Course Products:** `Featured Courses` on the homepage still displays 4 demo WooCommerce products (`Learn To Speak Like A Native Speaker`) from the original Phlox Institute demo import.
-- **SEO & Slugs:** Homepage meta description is `Featured on`, and the sole published blog post keeps a 2019 demo slug (`the-5-books-bill-gates-you-should-read-this-summer`).
-- **Page Hygiene:** Duplicate WooCommerce utility pages (`*-2`), `Sample Page` duplicates, and `Preview - Homepage Updates` (`/preview-updates/`) are all published.
-- **Currency Mismatch Check:** `woocommerce_currency` is set to `USD`, whereas the site targets Bangladesh (`abacusbraingymbd.com`).
+## What needs fixing
 
-## 4. Recommended Next Steps
-1. Replace or remove the 8 Phlox demo WooCommerce products (`ID 70`–`76`, `85`) with real Abacus courses or hide the shop section until ready.
-2. Set proper Rank Math SEO title and meta description on `Homepage` (`115`) and fix the blog post `103` slug.
-3. Unpublish or archive `/preview-updates/` (`1010`), `sample-page*`, and duplicate `*-2` WooCommerce pages.
-4. Finalize and publish `Privacy Policy` (`ID 3`).
+1. **Leftover demo products:** All 8 published WooCommerce products (IDs 70-76 and 85) are still named "Learn To Speak Like A Native Speaker" from the original Phlox demo, and four of them render directly on the homepage under Featured Courses.
+2. **SEO metadata and slugs:** Homepage `<meta name="description">` currently reads `Featured on`, and blog post 103 ("Unlocking the Power of Abacus Training...") still uses the old slug `/the-5-books-bill-gates-you-should-read-this-summer/`.
+3. **Extra pages left published:** Duplicate WooCommerce pages (`cart-2`, `checkout-2`, `my-account-2`, `wishlist-2`), `sample-page` / `sample-page-2`, old 2019 demo pages, and `preview-updates` (post 1010) are still live. `Privacy Policy` (post 3) is still in draft.
+4. **Currency setting:** WooCommerce currency is set to `USD` even though the site is for Bangladesh (`abacusbraingymbd.com`).

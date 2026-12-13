@@ -1,18 +1,17 @@
 # Abacus Brain Gym
 
-WordPress & WooCommerce project documentation, configuration snapshot, and site audit for **https://abacusbraingymbd.com** (tagline: *"Think Smarter"*).
+Project notes, theme CSS backup, and site audit for [abacusbraingymbd.com](https://abacusbraingymbd.com).
 
-## Current Status (2026-12-13)
-- **Live URL:** https://abacusbraingymbd.com (`HTTP 200`, ~372 KB homepage HTML)
-- **CMS / Runtime:** WordPress `7.2`, PHP `8.3.37` (Hostinger)
-- **Active Theme:** Phlox Pro `5.17.7` (with Elementor `4.4.3`, Depicter `4.8.6`)
-- **Forms & Commerce:** Fluent Forms `7.0.0` (6 published forms), WooCommerce `11.3.2` (currency: `USD`)
-- **Management:** WPVibe plugin `1.25.2` connected (verified read access)
+The site runs on WordPress 7.2 (PHP 8.3.37 on Hostinger) using Phlox Pro (5.17.7), Elementor, Depicter, Fluent Forms, and WooCommerce. All custom styling sits in the WordPress Customizer (`assets/css/phlox-pro-custom.css`) rather than a child theme.
 
-## Repository Contents
-- `ANALYSIS.md` — End-to-end architecture, SEO, UX, and technical audit
-- `STATUS.md` — Current production snapshot and action checklist
-- `docs/platform-and-plugins.md` — WordPress environment, theme templates, and full plugin inventory
-- `docs/content-and-forms.md` — Published pages, navigation menus, Fluent Forms, and product catalog
-- `docs/known-issues.md` — Leftover demo content, duplicate WooCommerce pages, and SEO gaps
-- `assets/css/phlox-pro-custom.css` — Exported live theme Custom CSS (`post_id=78`, ~152 KB)
+## What's in here
+
+- `assets/css/phlox-pro-custom.css` - exported custom CSS from Customizer (post ID 78)
+- `docs/platform-and-plugins.md` - active theme and installed plugin versions
+- `docs/content-and-forms.md` - pages, menus, Fluent Forms, and WooCommerce products
+- `docs/known-issues.md` - cleanup items found on the live site
+- `ANALYSIS.md` and `STATUS.md` - notes on current condition and pending fixes
+
+## Current notes
+
+The public site loads normally (`HTTP 200`). There is still some leftover demo content from the Phlox theme import, mainly 8 WooCommerce products titled "Learn To Speak Like A Native Speaker" showing up under Featured Courses, duplicate WooCommerce pages (`cart-2`, `checkout-2`, etc.), and an unedited homepage meta description (`Featured on`).
