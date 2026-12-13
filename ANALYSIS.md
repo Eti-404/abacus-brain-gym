@@ -4,7 +4,7 @@ Checked `https://abacusbraingymbd.com` on Dec 13, 2026.
 
 ## Setup
 
-WordPress 7.2 on PHP 8.3.37 (Hostinger + LiteSpeed Cache). Frontend is built with Phlox Pro 5.17.7, Elementor 4.4.3, and Depicter sliders. Lead capture and enrollment run through 6 Fluent Forms (contact, subscription, event registration, appointments, and program enrollment).
+WordPress 7.2 with Phlox Pro 5.17.7, Elementor 4.4.3, and Depicter sliders. Lead capture and enrollment run through 6 Fluent Forms (contact, subscription, event registration, appointments, and program enrollment).
 
 There is no custom plugin or child theme; theme styling is stored in Customizer Additional CSS (`assets/css/phlox-pro-custom.css`).
 

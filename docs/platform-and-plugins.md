@@ -3,8 +3,6 @@
 ## Environment
 - **Site URL:** https://abacusbraingymbd.com
 - **WordPress:** `7.2`
-- **PHP:** `8.3.37`
-- **Hosting Stack:** Hostinger + LiteSpeed Cache
 - **Show on front:** Static page (`page_on_front = 115`, `Homepage`)
 - **WooCommerce Currency:** `USD`
 
